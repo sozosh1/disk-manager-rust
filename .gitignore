@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Rust build artifacts
+/target/
+
+# Cargo lockfile:
+# For libraries it's usually not committed.
+Cargo.lock
+
+# Editor/IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.swp
+*.swo
+*~
